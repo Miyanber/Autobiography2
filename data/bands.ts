@@ -52,13 +52,15 @@ export const copyBandsData: Band[] = [
   {
     name: "Oasis",
     status: "archive",
-    playlistUrl: "https://music.youtube.com/playlist?list=PLXJ-5Zqovy4U&si=nWKyskrLpbfbuHTf",
+    playlistUrl:
+      "https://music.youtube.com/playlist?list=PLXJ-5Zqovy4U&si=nWKyskrLpbfbuHTf",
     period: "",
   },
   {
     name: "ナンバーガール",
     status: "archive",
-    playlistUrl: "https://music.youtube.com/playlist?list=PLLUk_qvCq-ak&si=CyzEKkogvij86Adb",
+    playlistUrl:
+      "https://music.youtube.com/playlist?list=PLLUk_qvCq-ak&si=CyzEKkogvij86Adb",
     period: "",
   },
   {
@@ -106,25 +108,29 @@ export const copyBandsData: Band[] = [
   {
     name: "超☆社会的サンダル",
     status: "archive",
-    playlistUrl: "https://music.youtube.com/watch?v=OlQ63wYlInc&si=1A9nLUukJsrPjw83",
+    playlistUrl:
+      "https://music.youtube.com/watch?v=OlQ63wYlInc&si=1A9nLUukJsrPjw83",
     period: "",
   },
   {
     name: "おいしくるメロンパン",
     status: "archive",
-    playlistUrl: "https://music.youtube.com/playlist?list=PLbZBMFPBME7Y&si=vrJNw59qM14zol1p",
+    playlistUrl:
+      "https://music.youtube.com/playlist?list=PLbZBMFPBME7Y&si=vrJNw59qM14zol1p",
     period: "",
   },
   {
     name: "JUDY AND MARY",
-    status: "active",
-    playlistUrl: "https://music.youtube.com/playlist?list=PLTweyx3EH5cw&si=aIELUBKEhh2rbTeP",
+    status: "archive",
+    playlistUrl:
+      "https://music.youtube.com/playlist?list=PLTweyx3EH5cw&si=aIELUBKEhh2rbTeP",
     period: "",
   },
   {
     name: "ハンブレッダーズ",
-    status: "active",
-    playlistUrl: "https://music.youtube.com/playlist?list=PLBo4GohWBHGg&si=gvnIXImo58WwtOh8",
+    status: "archive",
+    playlistUrl:
+      "https://music.youtube.com/playlist?list=PLBo4GohWBHGg&si=gvnIXImo58WwtOh8",
     period: "",
   },
   {
@@ -140,15 +146,26 @@ export const copyBandsData: Band[] = [
     period: "",
   },
   {
+    name: "Radiohead",
+    status: "active",
+    period: "",
+  },
+  {
     name: "andymori",
     status: "active",
-    playlistUrl: "https://music.youtube.com/watch?v=UhNfn08CGmg&si=LMOwDgSPzxRGkw21",
+    playlistUrl:
+      "",
     period: "",
   },
   {
     name: "せだい",
     status: "active",
-    period: "",
+    period: "https://music.youtube.com/playlist?list=PLBIVcQKf7xe8&si=a5uZr1y_VhS1T9BQ&drli=1",
+  },
+  {
+    name: "帰りの会",
+    status: "active",
+    period: "https://music.youtube.com/watch?v=jiM2VTQTAjc&si=B0oKrQMqBP02N7o5&drli=1",
   },
   {
     name: "ひとひら",
@@ -158,6 +175,6 @@ export const copyBandsData: Band[] = [
   {
     name: "171",
     status: "active",
-    period: "",
+    period: "https://music.youtube.com/playlist?list=PLYaIaTPoh8MA&si=NgH9hU3j2kVpkEA2&drli=1",
   },
 ];
