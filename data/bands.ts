@@ -143,29 +143,32 @@ export const copyBandsData: Band[] = [
   {
     name: "ずっと真夜中でいいのに。",
     status: "active",
+    playlistUrl: "",
     period: "",
   },
   {
     name: "Radiohead",
     status: "active",
+    playlistUrl: "",
     period: "",
   },
   {
     name: "andymori",
     status: "active",
-    playlistUrl:
-      "",
+    playlistUrl: "",
     period: "",
   },
   {
     name: "せだい",
     status: "active",
-    period: "https://music.youtube.com/playlist?list=PLBIVcQKf7xe8&si=a5uZr1y_VhS1T9BQ&drli=1",
+    playlistUrl: "https://music.youtube.com/playlist?list=PLBIVcQKf7xe8&si=a5uZr1y_VhS1T9BQ&drli=1",
+    period: "",
   },
   {
     name: "帰りの会",
     status: "active",
-    period: "https://music.youtube.com/watch?v=jiM2VTQTAjc&si=B0oKrQMqBP02N7o5&drli=1",
+    playlistUrl: "https://music.youtube.com/watch?v=jiM2VTQTAjc&si=B0oKrQMqBP02N7o5&drli=1",
+    period: "",
   },
   {
     name: "ひとひら",
@@ -175,6 +178,7 @@ export const copyBandsData: Band[] = [
   {
     name: "171",
     status: "active",
-    period: "https://music.youtube.com/playlist?list=PLYaIaTPoh8MA&si=NgH9hU3j2kVpkEA2&drli=1",
+    playlistUrl: "https://music.youtube.com/playlist?list=PLYaIaTPoh8MA&si=NgH9hU3j2kVpkEA2&drli=1",
+    period: "",
   },
 ];
