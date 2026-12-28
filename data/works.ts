@@ -70,7 +70,7 @@ export const works: Work[] = [
     appUrl: "https://www.curseforge.com/minecraft/mc-mods/kyoto-station-mod",
     githubUrl: "https://github.com/Miyanber/KyotoStationMod",
     createdAt: "2021-09-07",
-    show_on_top: true,
+    show_on_top: false,
   },
   {
     id: 8,
@@ -122,5 +122,16 @@ export const works: Work[] = [
     appUrl: "https://gdgoc-kobe.org",
     createdAt: "2026-06-30",
     show_on_top: false,
+  },
+  {
+    id: 13,
+    thumbnail: "/main/img/my-beef-plus-light.webp",
+    title: "My BEEF+",
+    overview:
+      "神戸大学のLMS「BEEF+」のUI・UXを刷新する非公式Chrome拡張機能。モダンな時間割・課題一覧・BEEF2026連携・ダークモードを提供。",
+    appUrl: "https://chromewebstore.google.com/detail/kkjiejobaminooeeinckcodelpdikbie",
+    githubUrl: "https://github.com/Miyanber/my-beef-plus",
+    createdAt: "2026-12-27",
+    show_on_top: true,
   },
 ];
